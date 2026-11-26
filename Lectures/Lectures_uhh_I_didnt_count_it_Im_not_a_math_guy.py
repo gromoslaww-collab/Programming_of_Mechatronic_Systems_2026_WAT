@@ -35,16 +35,19 @@ class DynamicGraph:
         self.axes.set_xlim(0, 8)
         self.axes.set_ylim(-1.5, 1.5)
 
-        self.data_line, = self.axes.plot([], [], 'b.', label='Data')
-        """This docstring notation is probably much better for larger comments and explanations. If we want to explain
-        a function we usually use docstring above the function definition."""
+
+        """ This docstring notation is probably much better for larger comments and explanations. If we want to explain
+        a function we usually use docstring above the function definition.
         #     What does the "," do here? It serves the same functionality as the following:
         #     self.data_line, = self.axes.plot([], [], 'b.', label='Data')
         #     creates a list containing graphical element "plot([], [], 'b.', label='Data')", to be specific:
         #     self.data_line = [plot_element]
         #     to retrieve the plot element we would normally:
         #     self.data_line = self.data_line[0]
-        #     or we can just use ",":  self.data_line, = self.axes.plot([], [], 'b.', label='Data')
+        #     or we can just use ",":  self.data_line, = self.axes.plot([], [], 'b.', label='Data')"""
+
+
+        self.data_line, = self.axes.plot([], [], 'b.', label='Data')
         self.approx_line, = self.axes.plot([], [], 'r-', label='Approximation')
 
         self.canvas = FigureCanvasTkAgg(self.figure, self.root)
